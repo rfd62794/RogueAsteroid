@@ -12,7 +12,7 @@ A classic arcade-style space shooter built with Python and Pygame, featuring phy
 ### Installation
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/RogueAsteroid.git
+git clone https://github.com/rfd62794/RogueAsteroid.git
 cd RogueAsteroid
 
 # Install dependencies
